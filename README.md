@@ -1,6 +1,6 @@
 # 💫🎨 CS231n Anime Mini Projects 🐱✨
 
-An applied deep learning practice repository that reimagines the **CS231n** course — but with **anime-themed datasets** and a touch of *kawaii energy* 💕🎀
+An applied deep learning practice repository that reimagines the **[CS231n](https://cs231n.stanford.edu/)** course — but with **anime-themed datasets** and a touch of *kawaii energy* 💕🎀
 
 > “Learn deep learning the fun way — with anime faces, manga panels, and cute data!” 🧠🌸
 
@@ -8,7 +8,7 @@ An applied deep learning practice repository that reimagines the **CS231n** cour
 
 ## 🌸 Overview
 
-Each mini project mirrors a **core topic from Stanford's CS231n** while grounding experiments in **anime imagery** or **Japanese text** 🇯🇵💻
+Each mini project mirrors a **core topic from [Stanford's CS231n](https://cs231n.stanford.edu/)** while grounding experiments in **anime imagery** or **Japanese text** 🇯🇵💻
 The goal is to bridge theory and practice — keeping projects reproducible, creative, and super fun to share on GitHub ✨🐾
 
 ---
