@@ -55,9 +55,7 @@ cs231n-anime-miniprojects/
 ## 💖 Example Topics
 
 ✨ Anime face attribute classification using the [Kaggle Anime Face Dataset](https://www.kaggle.com/datasets/splcher/animefacedataset)
-🎀 Danbooru tag prediction (e.g., `blonde_hair`, `red_eyes`)
 📚 Japanese Wikipedia text generation with character-level RNN
-📖 Manga panel detection using [Manga109](http://www.manga109.org/en/) + U-Net baseline
 
 ---
 
